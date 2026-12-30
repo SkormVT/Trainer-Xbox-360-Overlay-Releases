@@ -2,8 +2,8 @@
 
 <p align="center">
   <strong>Official Release Repository for <a href="https://skormvt.github.io/Trainer-Xbox-360-Overlay-Releases/">XenonPulse</a> (<code>XenonPulse.xex</code>) by Skorm</strong><br/>
-  Native PowerPC In-Game Trainer Overlay for <strong>Xbox 360 (RGH / JTAG / BadAvatar / BadAvatarExploit / AbadAvatar / BadUpdate)</strong><br/>
-  14 Supported Native Trainers · 9 Built-In Languages · ECDSA-Signed Automatic Hot-Updates
+  In-Game Trainer Overlay for <strong>Xbox 360 (RGH / JTAG / BadAvatar / BadAvatarExploit / AbadAvatar / BadUpdate)</strong><br/>
+  14 Supported Games · 9 Built-In Languages · Automatic Updates
 </p>
 
 <p align="center">
@@ -42,12 +42,12 @@
 
 ### How XenonPulse Works (License Key Activation)
 
-XenonPulse ships as a single lightweight loader plugin (`XenonPulse.xex`). Individual trainers are never exposed as loose files — they stream securely into console RAM once your key is activated:
+XenonPulse ships as a single easy-to-install plugin (`XenonPulse.xex`) with **per-console license activation**:
 
 1. **Download** `XenonPulse-v1.1.0.zip` (or `XenonPulse.xex`) from **[Latest Release](https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases/releases/latest)**.
 2. **Purchase your Monthly License ($10 USD / month)** on **[Ko-fi (ko-fi.com/skormvt)](https://ko-fi.com/skormvt)** and join our **[Official Discord (discord.gg/jDDSKP3XcX)](https://discord.gg/jDDSKP3XcX)** to receive your personal key (`XP-XXXX-XXXX-XXXX`) and direct support.
 3. **Install & Activate Once:** Copy `Plugins\XenonPulse.xex` and `XenonPulse\overlay.ini` to your Xbox 360 (`Hdd1:\` or `Usb0:\`), register it in `launch.ini`, launch any supported game, press **`Back + D-Pad Down`**, press **`X`**, and enter your key.
-4. **Automatic Streaming & Hot-Updates:** Your license binds to 1 Xbox 360 console (HWID). Every supported game automatically loads its latest ECDSA-signed trainer into RAM — new fixes and titles arrive silently without USB transfers or console reboots.
+4. **Automatic Game Support & Updates:** Valid for 1 Xbox 360 console per license. Every supported game loads automatically when you launch it, and new fixes or titles arrive automatically without copying files or rebooting.
 
 ### Official Links & Subscription
 - **Download `v1.1.0`:** [GitHub Releases](https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases/releases/latest)
@@ -73,7 +73,7 @@ We host live custom Xbox 360 multiplayer lobbies using our **2 official Xbox Liv
 ### Requirements
 
 - **Modded Xbox 360 (Required for `XenonPulse.xex`):** **RGH**, **JTAG**, **BadAvatar (`BadAvatarExploit` / `AbadAvatar`)**, **BadUpdate (`XeUnshackle`)**, or a similar exploit supporting DashLaunch / `launch.ini`.
-- **Active Internet Connection:** Ethernet or Wi-Fi on the Xbox 360 to validate your license and stream trainers/updates.
+- **Active Internet Connection:** Ethernet or Wi-Fi on the Xbox 360 to activate your license and receive updates.
 - **Storage:** Internal HDD (`Hdd1:\`) or FAT32 USB drive (`Usb0:\`).
 - **Active Monthly License Key:** Format `XP-XXXX-XXXX-XXXX` via **[Ko-fi](https://ko-fi.com/skormvt)**.
 
@@ -124,7 +124,7 @@ We host live custom Xbox 360 multiplayer lobbies using our **2 official Xbox Liv
 | Game | Title ID | Highlights |
 | :--- | :--- | :--- |
 | **Gears of War** | `4D5307D5` | Campaign cheats, 7v7 bots with configurable AI, lobby achievement unlocker (natural TA order or individual picker). |
-| **Gears of War 2** *(Normal & JP)* | `4D53082D` / `4D5308C8` | 10v10 balanced lobbies, up to 20-player party start, aggressive bots with instant backfill, Anti-AFK, RAM saver, x100 XP, Seriously 2.0, Gnasher mode, 79-achievement unlocker (TA-audited order or individual), Horde & campaign. |
+| **Gears of War 2** *(Normal & JP)* | `4D53082D` / `4D5308C8` | 10v10 balanced lobbies, up to 20-player party start, aggressive bots with instant backfill, Anti-AFK, long-match stability, x100 XP, Seriously 2.0, Gnasher mode, 79-achievement unlocker (TA-audited order or individual), Horde & campaign. |
 | **Gears of War 3** | `4D5308AB` | 10v10 custom lobbies, Gun Game, War Supporter, ordered/individual achievements, all medals (Versus/Horde/Beast), permanent character unlocks including limited characters. |
 | **Gears of War: Judgment** | `4D530A26` | 20-player balanced lobbies, Reaper on all maps, achievements, medals, ribbons, character/skin unlocks, and combat options. |
 | **Call of Duty: World at War** | `4156081C` | Campaign, Zombies (points, mystery box, Death Cards), Multiplayer TU7 (Force Host, bots, XP multiplier up to x30). |
@@ -155,7 +155,7 @@ We host live custom Xbox 360 multiplayer lobbies using our **2 official Xbox Liv
 1. **Descarga** `XenonPulse-v1.1.0.zip` (o `XenonPulse.xex`) desde **[Última Release (v1.1.0)](https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases/releases/latest)**.
 2. **Adquiere tu Licencia Mensual ($10 USD / mes)** en **[Ko-fi (`ko-fi.com/skormvt`)](https://ko-fi.com/skormvt)** y entra al **[Discord Oficial (`discord.gg/jDDSKP3XcX`)](https://discord.gg/jDDSKP3XcX)** para recibir tu clave personal (`XP-XXXX-XXXX-XXXX`) y soporte directo.
 3. **Instala y Activa una sola vez:** Copia `Plugins\XenonPulse.xex` y `XenonPulse\overlay.ini` a la raíz de tu disco interno (`Hdd1:\`) o memoria USB FAT32 (`Usb0:\` en BadAvatar/BadUpdate), agrégalo en una ranura libre de `[Plugins]` en tu `launch.ini` y reinicia.
-4. **Activa tu clave dentro de un juego:** Abre cualquiera de los **14 juegos compatibles**, espera unos 5 segundos, presiona **`Back + Cruceta Abajo`**, pulsa **`X`** e ingresa tu clave. Quedará vinculada a tu consola (HWID) y descargará automáticamente en memoria RAM todos los trainers y actualizaciones futuras sin volver a tocar la USB.
+4. **Activa tu clave dentro de un juego:** Abre cualquiera de los **14 juegos compatibles**, espera unos 5 segundos, presiona **`Back + Cruceta Abajo`**, pulsa **`X`** e ingresa tu clave. Queda vinculada a tu consola (1 consola por licencia) y todos los trainers y actualizaciones futuras funcionarán automáticamente sin volver a tocar la USB.
 
 ### Perfiles Oficiales de XenonPulse en Xbox Live (`XenonPulse4611` y `XenonPulse5425`)
 
