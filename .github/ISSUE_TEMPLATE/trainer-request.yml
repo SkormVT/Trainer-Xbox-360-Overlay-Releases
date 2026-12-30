@@ -9,11 +9,11 @@ body:
       value: |
         **English**
 
-        Submit one request per Xbox 360 game. Check [supported trainers](https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases#supported-native-trainers) and [open requests](https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases/issues?q=is%3Aissue+is%3Aopen+label%3Atrainer-request). If someone has requested the same game and version, give the issue a 👍 or add your details there. Add the game name to the issue title.
+        Submit one request per Xbox 360 game. Check [supported trainers](https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases#supported-native-trainers-14-titles--more-coming-soon) and [open requests](https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases/issues?q=is%3Aissue+is%3Aopen+label%3Atrainer-request). You can also join our [Discord](https://discord.gg/jDDSKP3XcX) to vote on upcoming games.
 
         **Español**
 
-        Abre una solicitud por juego de Xbox 360. Revisa los [trainers disponibles](https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases#supported-native-trainers) y las [solicitudes abiertas](https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases/issues?q=is%3Aissue+is%3Aopen+label%3Atrainer-request). Si alguien ya pidió el mismo juego y versión, apoya esa solicitud con 👍 o añade ahí tus detalles. Agrega el nombre del juego al título de tu solicitud.
+        Abre una solicitud por juego de Xbox 360. Revisa los [trainers disponibles](https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases#supported-native-trainers-14-titles--more-coming-soon) y las [solicitudes abiertas](https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases/issues?q=is%3Aissue+is%3Aopen+label%3Atrainer-request). También puedes unirte al [Discord oficial](https://discord.gg/jDDSKP3XcX) para votar los próximos juegos.
   - type: input
     id: game
     attributes:

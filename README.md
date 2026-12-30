@@ -1,239 +1,181 @@
-# XenonPulse (`XenonPulse4611`) — Xbox 360 Trainer Overlay & Live Gears of War 3 Lobbies
+# XenonPulse (`v1.1.0`) — Xbox 360 Modular Trainer Overlay (`XenonPulse4611` & `XenonPulse5425`)
 
 <p align="center">
-  <strong>Official release repository for <a href="https://jassoraygoza.github.io/Trainer-Xbox-360-Overlay-Releases/">XenonPulse</a> (<code>XenonPulse.xex</code>) by Skorm</strong><br/>
-  Xbox 360 In-Game Trainer Overlay &amp; Native PowerPC Plugin for <strong>RGH / JTAG / BadUpdate / BadAvatar</strong>
+  <strong>Official Release Repository for <a href="https://skormvt.github.io/Trainer-Xbox-360-Overlay-Releases/">XenonPulse</a> (<code>XenonPulse.xex</code>) by Skorm</strong><br/>
+  Native PowerPC In-Game Trainer Overlay for <strong>Xbox 360 (RGH / JTAG / BadAvatar / BadAvatarExploit / AbadAvatar / BadUpdate)</strong><br/>
+  14 Supported Native Trainers · 9 Built-In Languages · ECDSA-Signed Automatic Hot-Updates
 </p>
 
 <p align="center">
-  <a href="https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases/releases/latest"><strong>Download Latest Release</strong></a> ·
-  <a href="https://jassoraygoza.github.io/Trainer-Xbox-360-Overlay-Releases/"><strong>Official Website</strong></a> ·
-  <a href="https://discord.gg/3eUf3jpB"><strong>Join Discord</strong></a> ·
-  <a href="#currently-hosting-live-gears-of-war-3-custom-lobbies"><strong>Live GOW3 Lobbies (GT: XenonPulse4611)</strong></a> ·
-  <a href="#request-a-trainer"><strong>Request a Trainer</strong></a>
+  <a href="https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases/releases/latest"><strong>Download Latest Release (v1.1.0)</strong></a> ·
+  <a href="https://ko-fi.com/skormvt"><strong>Buy Monthly License ($10 USD/mo on Ko-fi)</strong></a> ·
+  <a href="https://discord.gg/jDDSKP3XcX"><strong>Join Official Discord</strong></a> ·
+  <a href="https://skormvt.github.io/Trainer-Xbox-360-Overlay-Releases/"><strong>Official Website (EN / ES)</strong></a> ·
+  <a href="https://skormvt.github.io/Trainer-Xbox-360-Overlay-Releases/guide.html"><strong>Full Install Guide</strong></a>
 </p>
 
 <p align="center">
-  <img src="./images/gears2.png" alt="XenonPulse Xbox 360 Trainer Overlay by Skorm (XenonPulse4611)" width="520" />
+  <strong>Language / Idioma:</strong>
+  <a href="#english"><strong>English</strong></a> ·
+  <a href="#español"><strong>Español</strong></a>
+</p>
+
+<p align="center">
+  <img src="./images/xenonpulse_overlay.png" alt="XenonPulse v1.1.0 Xbox 360 RGH BadAvatar Trainer Overlay by Skorm (XenonPulse4611 & XenonPulse5425)" width="680" />
 </p>
 
 <p align="center">
   <a href="https://ko-fi.com/skormvt">
-    <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support XenonPulse / Skorm on Ko-fi" />
+    <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Buy XenonPulse Monthly License on Ko-fi" />
   </a>
 </p>
 
 ---
 
-## Currently Hosting Live Gears of War 3 Custom Lobbies
+<a id="english"></a>
 
-> **Looking for `XenonPulse` or `XenonPulse4611` from an Xbox 360 Gears of War 3 match? You found the official home!**
+## English
 
-I am **currently hosting live custom Gears of War 3 multiplayer lobbies** on Xbox 360!
-Add my Xbox Live Gamertag **`XenonPulse4611`** to join anytime — retail Xbox 360, Xbox One, and Xbox Series X|S players can all join seamlessly with no mods required on your side.
+> **IMPORTANT REQUIREMENT:** To run `XenonPulse.xex` on your console, you **MUST** have a modified Xbox 360 with **RGH, JTAG, BadAvatar (`BadAvatarExploit` / `AbadAvatar`), BadUpdate (`XeUnshackle`), or a similar exploit with DashLaunch / `launch.ini` support**. It does **not** run on an unmodified retail Xbox 360.
+>
+> *(Note: You do **NOT** need a modded console to join our live custom Gears of War lobbies hosted by **`XenonPulse4611`** and **`XenonPulse5425`** — retail Xbox 360, Xbox One, and Xbox Series X|S players can join freely.)*
 
-### What's Running in `XenonPulse4611` Lobbies:
-- **10v10 Chaos Team Deathmatch** — Expanded teams up to **10v10**, **60 Team Lives**, **1-second human respawn**, and smart bot backfill so matches stay packed.
-- **Custom Gun Game Mode** — 14-weapon progression ladder ending on the **Frag Grenade**, execution demotion (getting executed drops you one weapon), anti-kill-steal down credit, and live in-game winner announcements.
-- **Single-Weapon Custom Modes** — Rotating fun modes including Boomshot Only, Torque Bow Only, Longshot Only, Gnasher Only, and more.
-- **Live Special Events (War Supporter Medal)** — Active Gears of War 3 multiplayer events so finishing full matches counts toward your **War Supporter Onyx Medal**, XP, and ribbons.
-- **100% Fair Play & Automated Anti-Cheat** — Zero host cheats or advantages; pure skill only. Automated Host Guard instantly kicks and permanently bans cheaters using god mode, speedhack, modded weapon damage, rapid fire, spoofed gamertags, or blatant silent aim.
-- **Coming Soon:** Custom **Gears of War: Judgment** lobbies!
+### How XenonPulse Works (License Key Activation)
 
-**Want to join, report a bug, or vote on the next game mode?**
-- **Xbox Live Gamertag:** `XenonPulse4611`
-- **Discord Community:** [Join the XenonPulse Discord](https://discord.gg/3eUf3jpB)
-- **Website:** [jassoraygoza.github.io/Trainer-Xbox-360-Overlay-Releases](https://jassoraygoza.github.io/Trainer-Xbox-360-Overlay-Releases/)
+XenonPulse ships as a single lightweight loader plugin (`XenonPulse.xex`). Individual trainers are never exposed as loose files — they stream securely into console RAM once your key is activated:
 
----
+1. **Download** `XenonPulse-v1.1.0.zip` (or `XenonPulse.xex`) from **[Latest Release](https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases/releases/latest)**.
+2. **Purchase your Monthly License ($10 USD / month)** on **[Ko-fi (ko-fi.com/skormvt)](https://ko-fi.com/skormvt)** and join our **[Official Discord (discord.gg/jDDSKP3XcX)](https://discord.gg/jDDSKP3XcX)** to receive your personal key (`XP-XXXX-XXXX-XXXX`) and direct support.
+3. **Install & Activate Once:** Copy `Plugins\XenonPulse.xex` and `XenonPulse\overlay.ini` to your Xbox 360 (`Hdd1:\` or `Usb0:\`), register it in `launch.ini`, launch any supported game, press **`Back + D-Pad Down`**, press **`X`**, and enter your key.
+4. **Automatic Streaming & Hot-Updates:** Your license binds to 1 Xbox 360 console (HWID). Every supported game automatically loads its latest ECDSA-signed trainer into RAM — new fixes and titles arrive silently without USB transfers or console reboots.
 
-## Requirements & Compatibility
-
-- **Console:** Xbox 360 with **RGH / JTAG / BadUpdate / BadAvatar** and **DashLaunch** installed.
-- *(Note: You do **not** need a modded console to join **`XenonPulse4611`**'s live Gears of War 3 lobbies — only to run the `XenonPulse.xex` overlay plugin yourself.)*
+### Official Links & Subscription
+- **Download `v1.1.0`:** [GitHub Releases](https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases/releases/latest)
+- **Monthly License ($10 USD / month):** [Buy on Ko-fi (`ko-fi.com/skormvt`)](https://ko-fi.com/skormvt)
+- **Community, Activation & Support:** [Join Discord (`discord.gg/jDDSKP3XcX`)](https://discord.gg/jDDSKP3XcX)
+- **Official Website (EN / ES):** [skormvt.github.io/Trainer-Xbox-360-Overlay-Releases](https://skormvt.github.io/Trainer-Xbox-360-Overlay-Releases/)
+- **Detailed Step-by-Step Guide (EN / ES):** [Online Installation & User Guide](https://skormvt.github.io/Trainer-Xbox-360-Overlay-Releases/guide.html)
 
 ---
 
-## Installation (Step-by-Step)
+### Live Custom Lobbies — Official XenonPulse Profiles (`XenonPulse4611` & `XenonPulse5425`)
 
-### Step 1: Download `XenonPulse.xex`
-1. Go to the **[Latest Release](https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases/releases/latest)**.
-2. Download **`XenonPulse.xex`**.
+> **Found `XenonPulse4611` or `XenonPulse5425` in an Xbox 360 Gears of War match? You found our official home!**
 
-### Step 2: Copy to your Console (USB or Internal HDD)
-Create a `Plugins` folder and copy `XenonPulse.xex` into one of these paths:
-- **USB Drive**: `Usb:\Plugins\XenonPulse.xex`
-- **Internal HDD**: `Hdd1:\Plugins\XenonPulse.xex`
+We host live custom Xbox 360 multiplayer lobbies using our **2 official Xbox Live profiles**:
+- **`XenonPulse4611`** — Live custom lobbies for **Gears of War: Judgment** (20-player balanced lobbies, Reaper enabled on all maps) and **Gears of War 3** (10v10 Chaos Team Deathmatch, custom Gun Game, single-weapon modes, and active War Supporter Special Events).
+- **`XenonPulse5425`** — Live custom lobbies for **Gears of War 2** (10v10 balanced lobbies, 20-player party lobbies, aggressive bots with instant human backfill, Anti-AFK, and long-match stability).
 
-*(You can copy it using a USB drive on PC or via FTP in Aurora).*
-
-### Step 3: Load it as a DashLaunch Plugin
-Choose either option:
-- **Option A — Edit `launch.ini`** (recommended):
-  Open your `launch.ini` (in the root of `Usb0:\` or `Hdd1:\`) and add `XenonPulse.xex` to an empty plugin slot under `[Plugins]`:
-  ```ini
-  [Plugins]
-  plugin1 =
-  plugin2 =
-  plugin3 = Usb:\Plugins\XenonPulse.xex
-  ```
-  *(Use `Hdd1:\Plugins\XenonPulse.xex` if you placed it on the internal hard drive, and do **not** overwrite existing stealth/network plugins in `plugin1` or `plugin2`).*
-
-- **Option B — Using DashLaunch GUI on Xbox 360**:
-  1. Launch **DashLaunch** on your Xbox 360.
-  2. Go to **Plugins** -> select an empty slot (e.g. `plugin3`).
-  3. Browse to `Usb0:\Plugins\XenonPulse.xex` (or `Hdd1:\Plugins\XenonPulse.xex`).
-  4. Press **RB**, select your storage device, and press **X** to **Save `launch.ini`**.
-
-### Step 4: Reboot & Play
-1. Reboot your Xbox 360 (or run BadUpdate / BadAvatar) so DashLaunch loads the plugin.
-2. Launch any supported game — a small notification will appear when the trainer is ready.
+**No mods are required to join** — add **`XenonPulse4611`** and **`XenonPulse5425`** on Xbox Live (Xbox 360, Xbox One, or Xbox Series X|S) and join our **[Discord](https://discord.gg/jDDSKP3XcX)** for live lobby status, events, and mode votes.
 
 ---
 
-## Controls
+### Requirements
+
+- **Modded Xbox 360 (Required for `XenonPulse.xex`):** **RGH**, **JTAG**, **BadAvatar (`BadAvatarExploit` / `AbadAvatar`)**, **BadUpdate (`XeUnshackle`)**, or a similar exploit supporting DashLaunch / `launch.ini`.
+- **Active Internet Connection:** Ethernet or Wi-Fi on the Xbox 360 to validate your license and stream trainers/updates.
+- **Storage:** Internal HDD (`Hdd1:\`) or FAT32 USB drive (`Usb0:\`).
+- **Active Monthly License Key:** Format `XP-XXXX-XXXX-XXXX` via **[Ko-fi](https://ko-fi.com/skormvt)**.
+
+---
+
+### Installation (Step-by-Step)
+
+#### Method A — RGH / JTAG (Internal HDD or USB via DashLaunch)
+1. Download **`XenonPulse-v1.1.0.zip`** from **[Releases](https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases/releases/latest)**.
+2. Copy the `Plugins` and `XenonPulse` folders to the root of `Hdd1:\` (recommended) or `Usb0:\`:
+   - `Hdd1:\Plugins\XenonPulse.xex`
+   - `Hdd1:\XenonPulse\overlay.ini`
+3. Add `XenonPulse.xex` to an empty slot under `[Plugins]` in `launch.ini` (do **not** overwrite your stealth server or XBDM):
+   ```ini
+   [Plugins]
+   plugin1 = Hdd1:\Plugins\xbdm.xex
+   plugin2 = Hdd1:\Plugins\Proto.xex
+   plugin3 = Hdd1:\Plugins\XenonPulse.xex
+   ```
+4. Reboot your Xbox 360, launch any supported game, wait ~5 seconds, press **`Back + D-Pad Down`**, press **`X`**, and enter your key.
+
+#### Method B — BadAvatar / BadAvatarExploit / AbadAvatar / BadUpdate (USB `launch.ini`)
+1. Copy `Plugins\XenonPulse.xex` and `XenonPulse\overlay.ini` to the root of your **BadAvatar / XeUnshackle FAT32 USB drive** (`Usb0:\`).
+2. Add `Usb0:\Plugins\XenonPulse.xex` to a free `[Plugins]` slot in `Usb0:\launch.ini`.
+3. Keep the USB drive connected while gaming. XenonPulse enables `HideBadAvatar=1` by default so the exploit profile stays hidden inside games.
+
+---
+
+### Controls & Built-In Languages
 
 | Action | Button |
 | :--- | :--- |
-| **Open / Close Trainer Overlay** | `Back + D-Pad Down` |
+| **Open / Close Overlay** | `Back / View + D-Pad Down` |
+| **Enter License Key (first launch)** | `X` |
 | **Navigate Options** | `D-Pad Up / Down` |
-| **Toggle / Activate Cheat** | `A` |
-| **Adjust Multi-Step Values (`<` `>`)** | `D-Pad Left / Right` |
+| **Toggle / Execute** | `A` |
+| **Change Values (`<` `>`)** | `D-Pad Left / Right` |
+| **Switch Tabs / Categories** | `LB / RB` |
 | **Switch Language (9 languages)** | `LT` (`EN`, `ES`, `PT`, `FR`, `DE`, `IT`, `RU`, `JA`, `ZH`) |
-| **In-Console Auto-Updater** | `RT` (when `[UPD]` appears in the header) |
-| **Close Overlay** | `B` |
+| **Reload Trainer / Retry Connection** | `Y` |
+| **Re-open Plugin Update Prompt** | `RT` |
+| **Close Menu** | `B` |
 
 ---
 
-## Supported Native Trainers
-- [Alan Wake (`4D530805`)](./Alan%20Wake%20(4D530805)/README.md)
-- [Assassin's Creed Rogue (`555308CE`)](./Assassins%20Creed%20Rogue%20(555308CE)/README.md)
-- [Call of Duty: Modern Warfare 3 (`415608CB`)](./Call%20of%20Duty%20Modern%20Warfare%203%20(415608CB)/README.md)
-- [Call of Duty: World at War (`4156081C`)](./Call%20of%20Duty%20World%20at%20War%20(4156081C)/README.md)
-- [Gears of War (`4D5307D5`)](./Gears%20of%20War%20(4D5307D5)/README.md)
-- [Gears of War 2 (`4D53082D` / `4D5308C8`)](./Gears%20of%20War%202%20(4D53082D%20-%204D5308C8)/README.md)
-- [Gears of War 3 (`4D5308AB`) — 10v10, Gun Game, Events & Host Guard](./Gears%20of%20War%203%20(4D5308AB)/README.md)
-- [Guitar Hero III: Legends of Rock (`415607F7`)](./Guitar%20Hero%20III%20Legends%20of%20Rock%20(415607F7)/README.md)
-- [Halo: Reach (`4D53085B`)](./Halo%20Reach%20(4D53085B)/README.md)
-- [MagnaCarta 2 (`4E4D07FA`)](./MagnaCarta%202%20(4E4D07FA)/README.md)
-- [Pure (`425607D9`)](./Pure%20(425607D9)/README.md)
-- [The Beatles: Rock Band (`454108B1`)](./The%20Beatles%20Rock%20Band%20(454108B1)/README.md)
+### Supported Native Trainers (14 Titles — More Coming Soon)
 
-## Frequently Asked Questions (FAQ)
+| Game | Title ID | Highlights |
+| :--- | :--- | :--- |
+| **Gears of War** | `4D5307D5` | Campaign cheats, 7v7 bots with configurable AI, lobby achievement unlocker (natural TA order or individual picker). |
+| **Gears of War 2** *(Normal & JP)* | `4D53082D` / `4D5308C8` | 10v10 balanced lobbies, up to 20-player party start, aggressive bots with instant backfill, Anti-AFK, RAM saver, x100 XP, Seriously 2.0, Gnasher mode, 79-achievement unlocker (TA-audited order or individual), Horde & campaign. |
+| **Gears of War 3** | `4D5308AB` | 10v10 custom lobbies, Gun Game, War Supporter, ordered/individual achievements, all medals (Versus/Horde/Beast), permanent character unlocks including limited characters. |
+| **Gears of War: Judgment** | `4D530A26` | 20-player balanced lobbies, Reaper on all maps, achievements, medals, ribbons, character/skin unlocks, and combat options. |
+| **Call of Duty: World at War** | `4156081C` | Campaign, Zombies (points, mystery box, Death Cards), Multiplayer TU7 (Force Host, bots, XP multiplier up to x30). |
+| **Call of Duty: Modern Warfare 3** | `415608CB` | Campaign, combat, Special Ops, and Survival options. |
+| **Halo: Reach** | `4D53085B` | Combat, movement, and weapon options. |
+| **Alan Wake** | `4D530805` | Combat, collectibles, and gameplay patches. |
+| **Assassin's Creed Rogue** | `555308CE` | Built-in cheat module ready to toggle. |
+| **Guitar Hero III** | `415607F7` | Auto-play, 1-controller co-op, max score, infinite Star Power (x8), No Fail, fast streak (x4). |
+| **Guitar Hero: Van Halen** | `4156083D` | Track, controller, power, and song helpers. |
+| **The Beatles: Rock Band** | `454108B1` | Band, microphone, No Fail, and controller routing options. |
+| **Pure** | `425607D9` | Infinite boost, trick meter, easier AI, Freestyle helpers (x10, frozen timer, points), instant 1st place. |
+| **MagnaCarta 2** | `4E4D080C` | Combat, party, inventory, progress counters, and built-in 117-quest guide. |
 
-- **Who is `XenonPulse4611` on Xbox Live?**
-  `XenonPulse4611` is the official Xbox Live Gamertag of the **XenonPulse** project creator (Skorm), currently hosting daily public & custom **Gears of War 3** lobbies (10v10 TDM, Gun Game, Special Events / War Supporter) on Xbox 360.
-- **Can I join `XenonPulse4611`'s Gears of War 3 lobbies on a regular Xbox One / Series X|S / Retail Xbox 360?**
-  Yes! Just add **`XenonPulse4611`** on Xbox Live and join session in progress, or hop into the [XenonPulse Discord](https://discord.gg/3eUf3jpB).
-- **Do matches in `XenonPulse4611` lobbies count toward War Supporter and Onyx Medals?**
-  Yes — make sure to stay until the match ends so Xbox Live saves your XP, ribbons, weapon kills, and **War Supporter** event progress.
-
-## Request a Trainer
-
-Check the supported trainers above and [search open requests](https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases/issues?q=is%3Aissue+is%3Aopen+label%3Atrainer-request) for your game and version. If there is already a request, give it a 👍 or add your version details in the same thread.
-
-[Open the trainer request form](https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases/issues/new?template=trainer-request.yml). Submit one request per game and describe the options you would like, one per line. Include the Title ID, Media ID, and Title Update (TU) if you know them.
-
-## Custom Cheat Tables (`.ini`)
-Also supports per-title `.ini` cheat tables placed in:
-- `Usb0:\XenonPulse\Cheats\<TitleID>.ini`
-- `Game:\Cheats\<TitleID>.ini`
+*Custom `.ini` cheat tables are also supported (`Usb0:\XenonPulse\Cheats\<TitleID>.ini` or `Hdd1:\XenonPulse\Cheats\<TitleID>.ini`). Request new titles on [GitHub Issues](https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases/issues/new?template=trainer-request.yml) or in our [Discord](https://discord.gg/jDDSKP3XcX).*
 
 ---
 
-## Support the Project
-If you enjoy **XenonPulse (Trainer Overlay by Skorm)** or have fun in **`XenonPulse4611`**'s Gears of War 3 lobbies and want to support future trainers and custom modes, you can buy me a coffee on Ko-fi:
+<a id="español"></a>
 
-<p align="left">
-  <a href="https://ko-fi.com/skormvt">
-    <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support XenonPulse on Ko-fi" />
-  </a>
-</p>
+## Español
 
----
+> **REQUISITO OBLIGATORIO:** Para ejecutar `XenonPulse.xex` en tu consola **NECESITAS obligatoriamente** una Xbox 360 modificada con **RGH, JTAG, BadAvatar (`BadAvatarExploit` / `AbadAvatar`), BadUpdate (`XeUnshackle`) o un exploit similar compatible con DashLaunch / `launch.ini`**. **No** funciona en consolas Xbox 360 originales sin modificar.
+>
+> *(Nota: Para **unirte a nuestras salas personalizadas** hosteadas por **`XenonPulse4611`** y **`XenonPulse5425`** **NO** necesitas chip ni modificaciones — puedes entrar desde cualquier Xbox 360 original, Xbox One o Xbox Series X|S.)*
 
-# Español — XenonPulse (`XenonPulse4611`) — Trainer Overlay para Xbox 360
+### Cómo Funciona XenonPulse (Activación con Clave)
 
-Binarios oficiales de **XenonPulse — Trainer Overlay by Skorm** (`XenonPulse.xex`) — overlay dentro del juego y plugin de trainers nativos en PowerPC para Xbox 360 con **RGH / JTAG / BadUpdate / BadAvatar**.
+1. **Descarga** `XenonPulse-v1.1.0.zip` (o `XenonPulse.xex`) desde **[Última Release (v1.1.0)](https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases/releases/latest)**.
+2. **Adquiere tu Licencia Mensual ($10 USD / mes)** en **[Ko-fi (`ko-fi.com/skormvt`)](https://ko-fi.com/skormvt)** y entra al **[Discord Oficial (`discord.gg/jDDSKP3XcX`)](https://discord.gg/jDDSKP3XcX)** para recibir tu clave personal (`XP-XXXX-XXXX-XXXX`) y soporte directo.
+3. **Instala y Activa una sola vez:** Copia `Plugins\XenonPulse.xex` y `XenonPulse\overlay.ini` a la raíz de tu disco interno (`Hdd1:\`) o memoria USB FAT32 (`Usb0:\` en BadAvatar/BadUpdate), agrégalo en una ranura libre de `[Plugins]` en tu `launch.ini` y reinicia.
+4. **Activa tu clave dentro de un juego:** Abre cualquiera de los **14 juegos compatibles**, espera unos 5 segundos, presiona **`Back + Cruceta Abajo`**, pulsa **`X`** e ingresa tu clave. Quedará vinculada a tu consola (HWID) y descargará automáticamente en memoria RAM todos los trainers y actualizaciones futuras sin volver a tocar la USB.
 
-- **Salas en vivo de Gears of War 3:** Agrega a **`XenonPulse4611`** en Xbox Live para unirte a partidas personalizadas 10v10, Gun Game, Eventos Especiales (Medalla Belicoso / War Supporter) y Anti-Cheat automático. *(Próximamente: Gears of War: Judgment).*
-- [Únete al Discord de XenonPulse](https://discord.gg/3eUf3jpB) para ver las novedades, unirte a las salas, reportar fallos y compartir demostraciones de trainers.
+### Perfiles Oficiales de XenonPulse en Xbox Live (`XenonPulse4611` y `XenonPulse5425`)
 
-## Requisitos y Compatibilidad
+Actualmente operamos **2 perfiles oficiales** en Xbox Live para salas personalizadas abiertas a toda la comunidad:
+- **`XenonPulse4611`** — Salas en vivo de **Gears of War: Judgment** (hasta 20 jugadores balanceados, Reaper en todos los mapas) y **Gears of War 3** (10v10, Gun Game, modos de un arma y eventos activos de War Supporter).
+- **`XenonPulse5425`** — Salas en vivo de **Gears of War 2** (10v10 balanceado, salas de hasta 20 jugadores, bots agresivos con reemplazo instantáneo por humanos y Anti-AFK).
 
-- **Consola:** Xbox 360 con **RGH / JTAG / BadUpdate / BadAvatar** y **DashLaunch** instalado.
+Agrega a **`XenonPulse4611`** y **`XenonPulse5425`** en Xbox Live y únete a nuestro **[Discord (`discord.gg/jDDSKP3XcX`)](https://discord.gg/jDDSKP3XcX)** para ver qué sala está activa, reportar bugs o votar nuevos juegos.
 
----
-
-## Instalación (Paso a Paso)
-
-### Paso 1: Descargar `XenonPulse.xex`
-1. Ve al **[Último Release](https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases/releases/latest)**.
-2. Descarga **`XenonPulse.xex`**.
-
-### Paso 2: Copiar a tu Consola (USB o Disco Interno)
-Crea una carpeta `Plugins` y copia `XenonPulse.xex` en una de estas rutas:
-- **Memoria USB**: `Usb:\Plugins\XenonPulse.xex`
-- **Disco Interno**: `Hdd1:\Plugins\XenonPulse.xex`
-
-*(Puedes copiarlo conectando la USB a la PC o por FTP desde Aurora).*
-
-### Paso 3: Cargarlo como Plugin en DashLaunch
-Elige una de estas dos opciones:
-- **Opción A — Editar `launch.ini`** (recomendado):
-  Abre tu archivo `launch.ini` (en la raíz de `Usb0:\` o `Hdd1:\`) y agrega `XenonPulse.xex` en una ranura libre dentro de `[Plugins]`:
-  ```ini
-  [Plugins]
-  plugin1 =
-  plugin2 =
-  plugin3 = Usb:\Plugins\XenonPulse.xex
-  ```
-  *(Usa `Hdd1:\Plugins\XenonPulse.xex` si lo pusiste en el disco interno, y **no** sobrescribas tus plugins de stealth o red en `plugin1` o `plugin2`).*
-
-- **Opción B — Desde DashLaunch en Xbox 360**:
-  1. Abre **DashLaunch** en tu Xbox 360.
-  2. Entra a **Plugins** -> elige una ranura vacía (por ejemplo `plugin3`).
-  3. Busca `Usb0:\Plugins\XenonPulse.xex` (o `Hdd1:\Plugins\XenonPulse.xex`).
-  4. Pulsa **RB**, selecciona tu dispositivo y pulsa **X** para **Guardar `launch.ini`**.
-
-### Paso 4: Reiniciar y Jugar
-1. Reinicia tu Xbox 360 (o ejecuta BadUpdate / BadAvatar) para que DashLaunch cargue el plugin.
-2. Abre cualquier juego compatible — aparecerá una notificación pequeña cuando el trainer esté listo.
+### Enlaces Oficiales
+- **Descargar `v1.1.0`:** [GitHub Releases](https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases/releases/latest)
+- **Comprar Licencia Mensual ($10 USD / mes):** [Ko-fi (`ko-fi.com/skormvt`)](https://ko-fi.com/skormvt)
+- **Discord Oficial (Soporte y Claves):** [discord.gg/jDDSKP3XcX](https://discord.gg/jDDSKP3XcX)
+- **Sitio Web Oficial (ES / EN):** [skormvt.github.io/Trainer-Xbox-360-Overlay-Releases](https://skormvt.github.io/Trainer-Xbox-360-Overlay-Releases/)
+- **Guía Detallada de Instalación (RGH y BadAvatar):** [Abrir Guía Online](https://skormvt.github.io/Trainer-Xbox-360-Overlay-Releases/guide.html)
 
 ---
 
-## Controles
-
-| Acción | Botón |
-| :--- | :--- |
-| **Abrir / Cerrar Overlay del Trainer** | `Back + D-Pad Abajo` |
-| **Navegar Opciones** | `D-Pad Arriba / Abajo` |
-| **Activar / Desactivar Truco** | `A` |
-| **Cambiar Valores (`<` `>`)** | `D-Pad Izquierda / Derecha` |
-| **Cambiar Idioma (9 idiomas)** | `LT` (`EN`, `ES`, `PT`, `FR`, `DE`, `IT`, `RU`, `JA`, `ZH`) |
-| **Actualizador Automático en Consola** | `RT` (cuando aparezca `[UPD]` en la cabecera) |
-| **Cerrar Overlay** | `B` |
-
----
-
-## Solicitar un trainer
-
-Consulta la [lista de trainers disponibles](#supported-native-trainers) y [busca solicitudes abiertas](https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases/issues?q=is%3Aissue+is%3Aopen+label%3Atrainer-request) para tu juego y versión. Si ya hay una solicitud, puedes apoyarla con 👍 o añadir los datos de tu versión en el mismo hilo.
-
-[Abre el formulario para solicitar un trainer](https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases/issues/new?template=trainer-request.yml). Envía una solicitud por juego y describe las opciones que te gustaría tener, una por línea. Incluye el Title ID, el Media ID y el Title Update (TU) si los conoces.
-
-## Tablas de Trucos Personalizadas (`.ini`)
-También es compatible con tablas `.ini` por juego colocadas en:
-- `Usb0:\XenonPulse\Cheats\<TitleID>.ini`
-- `Game:\Cheats\<TitleID>.ini`
-
----
-
-## Apoya el Proyecto
-Si te gusta **XenonPulse (Trainer Overlay by Skorm)** y quieres apoyar el desarrollo de nuevos trainers y actualizaciones, puedes invitarme un café en Ko-fi:
-
-<p align="left">
-  <a href="https://ko-fi.com/skormvt">
-    <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Apóyame en Ko-fi" />
-  </a>
+<p align="center">
+  <strong>XenonPulse v1.1.0</strong> · Created by <strong>Skorm</strong> (<code>XenonPulse4611</code> &amp; <code>XenonPulse5425</code>) ·
+  <a href="https://ko-fi.com/skormvt">Ko-fi ($10/mo)</a> ·
+  <a href="https://discord.gg/jDDSKP3XcX">Discord</a>
 </p>
