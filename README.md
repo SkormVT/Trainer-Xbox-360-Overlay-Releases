@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases/releases/latest"><strong>Download Latest Release (v1.1.0)</strong></a> ·
-  <a href="https://ko-fi.com/skormvt"><strong>Buy Monthly License ($10 USD/mo on Ko-fi)</strong></a> ·
+  <a href="https://ko-fi.com/skormvt"><strong>Buy Monthly License ($15 USD/mo on Ko-fi)</strong></a> ·
   <a href="https://discord.gg/jDDSKP3XcX"><strong>Join Official Discord</strong></a> ·
   <a href="https://skormvt.github.io/Trainer-Xbox-360-Overlay-Releases/"><strong>Official Website (EN / ES)</strong></a> ·
   <a href="https://skormvt.github.io/Trainer-Xbox-360-Overlay-Releases/guide.html"><strong>Full Install Guide</strong></a>
@@ -45,13 +45,13 @@
 XenonPulse ships as a single easy-to-install plugin (`XenonPulse.xex`) with **per-console license activation**:
 
 1. **Download** `XenonPulse-v1.1.0.zip` (or `XenonPulse.xex`) from **[Latest Release](https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases/releases/latest)**.
-2. **Purchase your Monthly License ($10 USD / month)** on **[Ko-fi (ko-fi.com/skormvt)](https://ko-fi.com/skormvt)** and join our **[Official Discord (discord.gg/jDDSKP3XcX)](https://discord.gg/jDDSKP3XcX)** to receive your personal key (`XP-XXXX-XXXX-XXXX`) and direct support.
+2. **Purchase your Monthly License ($15 USD / month)** on **[Ko-fi (ko-fi.com/skormvt)](https://ko-fi.com/skormvt)** and join our **[Official Discord (discord.gg/jDDSKP3XcX)](https://discord.gg/jDDSKP3XcX)** to receive your personal key (`XP-XXXX-XXXX-XXXX`) and direct support.
 3. **Install & Activate Once:** Copy `Plugins\XenonPulse.xex` and `XenonPulse\overlay.ini` to your Xbox 360 (`Hdd1:\` or `Usb0:\`), register it in `launch.ini`, launch any supported game, press **`Back + D-Pad Down`**, press **`X`**, and enter your key.
 4. **Automatic Game Support & Updates:** Valid for 1 Xbox 360 console per license. Every supported game loads automatically when you launch it, and new fixes or titles arrive automatically without copying files or rebooting.
 
 ### Official Links & Subscription
 - **Download `v1.1.0`:** [GitHub Releases](https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases/releases/latest)
-- **Monthly License ($10 USD / month):** [Buy on Ko-fi (`ko-fi.com/skormvt`)](https://ko-fi.com/skormvt)
+- **Monthly License ($15 USD / month):** [Buy on Ko-fi (`ko-fi.com/skormvt`)](https://ko-fi.com/skormvt)
 - **Community, Activation & Support:** [Join Discord (`discord.gg/jDDSKP3XcX`)](https://discord.gg/jDDSKP3XcX)
 - **Official Website (EN / ES):** [skormvt.github.io/Trainer-Xbox-360-Overlay-Releases](https://skormvt.github.io/Trainer-Xbox-360-Overlay-Releases/)
 - **Detailed Step-by-Step Guide (EN / ES):** [Online Installation & User Guide](https://skormvt.github.io/Trainer-Xbox-360-Overlay-Releases/guide.html)
@@ -153,7 +153,7 @@ We host live custom Xbox 360 multiplayer lobbies using our **2 official Xbox Liv
 ### Cómo Funciona XenonPulse (Activación con Clave)
 
 1. **Descarga** `XenonPulse-v1.1.0.zip` (o `XenonPulse.xex`) desde **[Última Release (v1.1.0)](https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases/releases/latest)**.
-2. **Adquiere tu Licencia Mensual ($10 USD / mes)** en **[Ko-fi (`ko-fi.com/skormvt`)](https://ko-fi.com/skormvt)** y entra al **[Discord Oficial (`discord.gg/jDDSKP3XcX`)](https://discord.gg/jDDSKP3XcX)** para recibir tu clave personal (`XP-XXXX-XXXX-XXXX`) y soporte directo.
+2. **Adquiere tu Licencia Mensual ($15 USD / mes)** en **[Ko-fi (`ko-fi.com/skormvt`)](https://ko-fi.com/skormvt)** y entra al **[Discord Oficial (`discord.gg/jDDSKP3XcX`)](https://discord.gg/jDDSKP3XcX)** para recibir tu clave personal (`XP-XXXX-XXXX-XXXX`) y soporte directo.
 3. **Instala y Activa una sola vez:** Copia `Plugins\XenonPulse.xex` y `XenonPulse\overlay.ini` a la raíz de tu disco interno (`Hdd1:\`) o memoria USB FAT32 (`Usb0:\` en BadAvatar/BadUpdate), agrégalo en una ranura libre de `[Plugins]` en tu `launch.ini` y reinicia.
 4. **Activa tu clave dentro de un juego:** Abre cualquiera de los **14 juegos compatibles**, espera unos 5 segundos, presiona **`Back + Cruceta Abajo`**, pulsa **`X`** e ingresa tu clave. Queda vinculada a tu consola (1 consola por licencia) y todos los trainers y actualizaciones futuras funcionarán automáticamente sin volver a tocar la USB.
 
@@ -167,7 +167,7 @@ Agrega a **`XenonPulse4611`** y **`XenonPulse5425`** en Xbox Live y únete a nue
 
 ### Enlaces Oficiales
 - **Descargar `v1.1.0`:** [GitHub Releases](https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases/releases/latest)
-- **Comprar Licencia Mensual ($10 USD / mes):** [Ko-fi (`ko-fi.com/skormvt`)](https://ko-fi.com/skormvt)
+- **Comprar Licencia Mensual ($15 USD / mes):** [Ko-fi (`ko-fi.com/skormvt`)](https://ko-fi.com/skormvt)
 - **Discord Oficial (Soporte y Claves):** [discord.gg/jDDSKP3XcX](https://discord.gg/jDDSKP3XcX)
 - **Sitio Web Oficial (ES / EN):** [skormvt.github.io/Trainer-Xbox-360-Overlay-Releases](https://skormvt.github.io/Trainer-Xbox-360-Overlay-Releases/)
 - **Guía Detallada de Instalación (RGH y BadAvatar):** [Abrir Guía Online](https://skormvt.github.io/Trainer-Xbox-360-Overlay-Releases/guide.html)
@@ -176,6 +176,6 @@ Agrega a **`XenonPulse4611`** y **`XenonPulse5425`** en Xbox Live y únete a nue
 
 <p align="center">
   <strong>XenonPulse v1.1.0</strong> · Created by <strong>Skorm</strong> (<code>XenonPulse4611</code> &amp; <code>XenonPulse5425</code>) ·
-  <a href="https://ko-fi.com/skormvt">Ko-fi ($10/mo)</a> ·
+  <a href="https://ko-fi.com/skormvt">Ko-fi ($15/mo)</a> ·
   <a href="https://discord.gg/jDDSKP3XcX">Discord</a>
 </p>
