@@ -40,14 +40,16 @@
 >
 > *(Note: You do **NOT** need a modded console to join our live custom Gears of War lobbies hosted by **`XenonPulse4611`** and **`XenonPulse5425`** — retail Xbox 360, Xbox One, and Xbox Series X|S players can join freely.)*
 
-### How XenonPulse Works (License Key Activation)
+### How XenonPulse Works (Free Permanent SP Key & Monthly Pro License)
 
-XenonPulse ships as a single easy-to-install plugin (`XenonPulse.xex`) with **per-console license activation**:
+XenonPulse ships as a single easy-to-install plugin (`XenonPulse.xex`) with **two activation options**:
 
 1. **Download** `XenonPulse-v1.1.0.zip` (or `XenonPulse.xex`) from **[Latest Release](https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases/releases/latest)**.
-2. **Purchase your Monthly License ($15 USD / month)** on **[Ko-fi (ko-fi.com/skormvt)](https://ko-fi.com/skormvt)** and join our **[Official Discord (discord.gg/jDDSKP3XcX)](https://discord.gg/jDDSKP3XcX)** to receive your personal key (`XP-XXXX-XXXX-XXXX`) and direct support.
-3. **Install & Activate Once:** Copy `Plugins\XenonPulse.xex` and `XenonPulse\overlay.ini` to your Xbox 360 (`Hdd1:\` or `Usb0:\`), register it in `launch.ini`, launch any supported game, press **`Back + D-Pad Down`**, press **`X`**, and enter your key.
-4. **Automatic Game Support & Updates:** Valid for 1 Xbox 360 console per license. Every supported game loads automatically when you launch it, and new fixes or titles arrive automatically without copying files or rebooting.
+2. **Choose your key:**
+   - **Free Permanent Single-Player Key (`XP-FREE-PASS-SP26`):** Free forever — no payment required. Unlocks basic **Single-Player / Campaign & Horde** combat cheats on enabled Single-Player titles *(currently **Gears of War 1, 2, 3, and Judgment** — more Single-Player games coming soon; excludes XP/levels, achievements, and multiplayer)*.
+   - **Monthly Full License ($15 USD / month):** Purchase on **[Ko-fi (ko-fi.com/skormvt)](https://ko-fi.com/skormvt)** and join our **[Official Discord (discord.gg/jDDSKP3XcX)](https://discord.gg/jDDSKP3XcX)** to receive your personal `XP-XXXX-XXXX-XXXX` key unlocking all games, custom lobbies, XP, medals, and achievements.
+3. **Install & Activate Once:** Copy `Plugins\XenonPulse.xex` and `XenonPulse\overlay.ini` to your Xbox 360 (`Hdd1:\` or `Usb0:\`), register it in `launch.ini`, launch a supported game, press **`Back + D-Pad Down`**, press **`X`**, and enter `XP-FREE-PASS-SP26` (Free SP) or your personal Paid key.
+4. **Upgrade Anytime In-Game:** Started with the Free Permanent key? You can switch to a Paid key at any time directly inside the menu by pressing **`X`** (or **`RT`**) — full features unlock immediately without rebooting. Valid for 1 Xbox 360 console per Paid license, with automatic updates and no extra game files to copy.
 
 ### Official Links & Subscription
 - **Download `v1.1.0`:** [GitHub Releases](https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases/releases/latest)
@@ -75,7 +77,7 @@ We host live custom Xbox 360 multiplayer lobbies using our **2 official Xbox Liv
 - **Modded Xbox 360 (Required for `XenonPulse.xex`):** **RGH**, **JTAG**, **BadAvatar (`BadAvatarExploit` / `AbadAvatar`)**, **BadUpdate (`XeUnshackle`)**, or a similar exploit supporting DashLaunch / `launch.ini`.
 - **Active Internet Connection:** Ethernet or Wi-Fi on the Xbox 360 to activate your license and receive updates.
 - **Storage:** Internal HDD (`Hdd1:\`) or FAT32 USB drive (`Usb0:\`).
-- **Active Monthly License Key:** Format `XP-XXXX-XXXX-XXXX` via **[Ko-fi](https://ko-fi.com/skormvt)**.
+- **License Key:** Use the **Free Permanent Single-Player key `XP-FREE-PASS-SP26`** (basic SP/Horde modes on enabled titles, upgradeable anytime) or a **Full Monthly License key** (`XP-XXXX-XXXX-XXXX`) via **[Ko-fi](https://ko-fi.com/skormvt)**.
 
 ---
 
@@ -107,14 +109,14 @@ We host live custom Xbox 360 multiplayer lobbies using our **2 official Xbox Liv
 | Action | Button |
 | :--- | :--- |
 | **Open / Close Overlay** | `Back / View + D-Pad Down` |
-| **Enter License Key (first launch)** | `X` |
+| **Enter / Switch License Key** | `X` (first launch / Free tier) or `RT` (anytime when no update prompt is pending) |
 | **Navigate Options** | `D-Pad Up / Down` |
 | **Toggle / Execute** | `A` |
 | **Change Values (`<` `>`)** | `D-Pad Left / Right` |
 | **Switch Tabs / Categories** | `LB / RB` |
 | **Switch Language (9 languages)** | `LT` (`EN`, `ES`, `PT`, `FR`, `DE`, `IT`, `RU`, `JA`, `ZH`) |
 | **Reload Trainer / Retry Connection** | `Y` |
-| **Re-open Plugin Update Prompt** | `RT` |
+| **Re-open Plugin Update / Switch Key** | `RT` |
 | **Close Menu** | `B` |
 
 ---
@@ -150,12 +152,14 @@ We host live custom Xbox 360 multiplayer lobbies using our **2 official Xbox Liv
 >
 > *(Nota: Para **unirte a nuestras salas personalizadas** hosteadas por **`XenonPulse4611`** y **`XenonPulse5425`** **NO** necesitas chip ni modificaciones — puedes entrar desde cualquier Xbox 360 original, Xbox One o Xbox Series X|S.)*
 
-### Cómo Funciona XenonPulse (Activación con Clave)
+### Cómo Funciona XenonPulse (Clave Gratuita Permanente y Licencia Mensual)
 
 1. **Descarga** `XenonPulse-v1.1.0.zip` (o `XenonPulse.xex`) desde **[Última Release (v1.1.0)](https://github.com/SkormVT/Trainer-Xbox-360-Overlay-Releases/releases/latest)**.
-2. **Adquiere tu Licencia Mensual ($15 USD / mes)** en **[Ko-fi (`ko-fi.com/skormvt`)](https://ko-fi.com/skormvt)** y entra al **[Discord Oficial (`discord.gg/jDDSKP3XcX`)](https://discord.gg/jDDSKP3XcX)** para recibir tu clave personal (`XP-XXXX-XXXX-XXXX`) y soporte directo.
+2. **Elige tu tipo de clave:**
+   - **Clave Gratuita Permanente Single Player (`XP-FREE-PASS-SP26`):** Gratis para siempre, sin pago ni vencimiento. Permite acceder a los modos básicos de **Campaña y Horda** en los títulos Single Player habilitados *(actualmente **Gears of War 1, 2, 3 y Judgment** — próximamente se añadirán más juegos Single Player; sin aumento de niveles, experiencia, logros ni multijugador)*.
+   - **Licencia Mensual Completa ($15 USD / mes):** Adquiérela en **[Ko-fi (`ko-fi.com/skormvt`)](https://ko-fi.com/skormvt)** y entra al **[Discord Oficial (`discord.gg/jDDSKP3XcX`)](https://discord.gg/jDDSKP3XcX)** para recibir tu clave personal (`XP-XXXX-XXXX-XXXX`) con acceso total a todos los juegos, multijugador, XP, medallas y logros.
 3. **Instala y Activa una sola vez:** Copia `Plugins\XenonPulse.xex` y `XenonPulse\overlay.ini` a la raíz de tu disco interno (`Hdd1:\`) o memoria USB FAT32 (`Usb0:\` en BadAvatar/BadUpdate), agrégalo en una ranura libre de `[Plugins]` en tu `launch.ini` y reinicia.
-4. **Activa tu clave dentro de un juego:** Abre cualquiera de los **14 juegos compatibles**, espera unos 5 segundos, presiona **`Back + Cruceta Abajo`**, pulsa **`X`** e ingresa tu clave. Queda vinculada a tu consola (1 consola por licencia) y todos los trainers y actualizaciones futuras funcionarán automáticamente sin volver a tocar la USB.
+4. **Activa o cambia de clave dentro del juego:** Abre un juego compatible, espera unos 5 segundos, presiona **`Back + Cruceta Abajo`**, pulsa **`X`** e ingresa `XP-FREE-PASS-SP26` (Gratis SP) o tu clave de paga. Si empiezas con la clave gratuita, puedes **cambiarla por una de paga en cualquier momento** desde el mismo menú pulsando **`X`** (o **`RT`**) sin reiniciar el juego.
 
 ### Perfiles Oficiales de XenonPulse en Xbox Live (`XenonPulse4611` y `XenonPulse5425`)
 
