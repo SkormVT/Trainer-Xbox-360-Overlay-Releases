@@ -3,7 +3,7 @@
 <p align="center">
   <strong>Official Release Repository for <a href="https://skormvt.github.io/Trainer-Xbox-360-Overlay-Releases/">XenonPulse</a> (<code>XenonPulse.xex</code>) by Skorm</strong><br/>
   In-Game Trainer Overlay for <strong>Xbox 360 (RGH / JTAG / BadAvatar / BadAvatarExploit / AbadAvatar / BadUpdate)</strong><br/>
-  14 Supported Games · 9 Built-In Languages · Automatic Updates
+  15 Supported Games · 9 Built-In Languages · Automatic Updates
 </p>
 
 <p align="center">
@@ -121,7 +121,7 @@ We host live custom Xbox 360 multiplayer lobbies using our **2 official Xbox Liv
 
 ---
 
-### Supported Native Trainers (14 Titles — More Coming Soon)
+### Supported Native Trainers (15 Titles — More Coming Soon)
 
 | Game | Title ID | Highlights |
 | :--- | :--- | :--- |
@@ -134,6 +134,7 @@ We host live custom Xbox 360 multiplayer lobbies using our **2 official Xbox Liv
 | **Halo: Reach** | `4D53085B` | Combat, movement, and weapon options. |
 | **Alan Wake** | `4D530805` | Combat, collectibles, and gameplay patches. |
 | **Assassin's Creed Rogue** | `555308CE` | Built-in cheat module ready to toggle. |
+| **Kane & Lynch: Dead Men** | `534307E0` | Solo lobby start (1 player), fast lobby countdown, multiplayer bots (up to 7), character picker (Kane / Lynch / Random per round), God Mode, One-Hit Kill, and 360° Aim Assist. |
 | **Guitar Hero III** | `415607F7` | Auto-play, 1-controller co-op, max score, infinite Star Power (x8), No Fail, fast streak (x4). |
 | **Guitar Hero: Van Halen** | `4156083D` | Track, controller, power, and song helpers. |
 | **The Beatles: Rock Band** | `454108B1` | Band, microphone, No Fail, and controller routing options. |
